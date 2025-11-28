@@ -1,0 +1,11 @@
+src/vendor/
+src/composer.lock
+src/runtime/
+src/web/assets/
+.env
+docker/db_data/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
